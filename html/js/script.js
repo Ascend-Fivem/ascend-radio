@@ -12,11 +12,11 @@ $(function () {
     document.onkeyup = function (data) {
         if (data.key == "Escape") {
             // Escape key
-            $.post("https://qb-radio/escape", JSON.stringify({}));
+            $.post("https://ascend-radio/escape", JSON.stringify({}));
         } else if (data.key == "Enter") {
             // Enter key
             $.post(
-                "https://qb-radio/joinRadio",
+                "https://ascend-radio/joinRadio",
                 JSON.stringify({
                     channel: $("#channel").val(),
                 })
@@ -35,7 +35,7 @@ $(document).on("click", "#submit", function (e) {
     e.preventDefault();
 
     $.post(
-        "https://qb-radio/joinRadio",
+        "https://ascend-radio/joinRadio",
         JSON.stringify({
             channel: $("#channel").val(),
         })
@@ -49,14 +49,14 @@ $(document).on("click", "#submit", function (e) {
 $(document).on("click", "#disconnect", function (e) {
     e.preventDefault();
 
-    $.post("https://qb-radio/leaveRadio");
+    $.post("https://ascend-radio/leaveRadio");
 });
 
 $(document).on("click", "#volumeUp", function (e) {
     e.preventDefault();
 
     $.post(
-        "https://qb-radio/volumeUp",
+        "https://ascend-radio/volumeUp",
         JSON.stringify({
             channel: $("#channel").val(),
         })
@@ -67,7 +67,7 @@ $(document).on("click", "#volumeDown", function (e) {
     e.preventDefault();
 
     $.post(
-        "https://qb-radio/volumeDown",
+        "https://ascend-radio/volumeDown",
         JSON.stringify({
             channel: $("#channel").val(),
         })
@@ -78,7 +78,7 @@ $(document).on("click", "#decreaseradiochannel", function (e) {
     e.preventDefault();
 
     $.post(
-        "https://qb-radio/decreaseradiochannel",
+        "https://ascend-radio/decreaseradiochannel",
         JSON.stringify({
             channel: $("#channel").val(),
         })
@@ -93,7 +93,7 @@ $(document).on("click", "#increaseradiochannel", function (e) {
     e.preventDefault();
 
     $.post(
-        "https://qb-radio/increaseradiochannel",
+        "https://ascend-radio/increaseradiochannel",
         JSON.stringify({
             channel: $("#channel").val(),
         })
@@ -108,7 +108,7 @@ $(document).on("click", "#poweredOff", function (e) {
     e.preventDefault();
 
     $.post(
-        "https://qb-radio/poweredOff",
+        "https://ascend-radio/poweredOff",
         JSON.stringify({
             channel: $("#channel").val(),
         })
