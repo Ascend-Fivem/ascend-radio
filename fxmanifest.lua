@@ -5,6 +5,7 @@ description 'Ascend-Radio'
 version '1.0.0'
 
 shared_script {
+  '@ascend-base/bridge/qb/names.lua', -- keep first
   '@ascend-base/shared/locale.lua',
   'locales/en.lua',
   'locales/*.lua',
@@ -29,3 +30,5 @@ files {
 dependency 'pma-voice'
 
 lua54 'yes'
+
+provide 'qb-radio'
