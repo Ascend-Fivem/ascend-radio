@@ -171,7 +171,8 @@ end)
 
 -- NUI
 RegisterNUICallback('joinRadio', function(data, cb)
-    local rchannel = Ascend.Shared.Round(tonumber(data.channel), 2)
+    local typed = tonumber(data.channel) -- nil when the channel box is empty
+    local rchannel = typed and Ascend.Shared.Round(typed, 2)
     if rchannel ~= nil then
         if rchannel <= Config.MaxFrequency and rchannel > 0 then
             if rchannel ~= RadioChannel then
